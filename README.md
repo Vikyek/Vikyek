@@ -144,7 +144,7 @@ Your sponsorship directly funds bare-metal hardware testbeds (multi-disk Bcachef
 
 <div align="center">
 
-**Last updated:** 2026-11-12  
+**Last updated:** 2026-12-09  
 *Profile README with automated stats and contribution tracking*
 
 </div>
