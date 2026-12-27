@@ -74,6 +74,18 @@
 
 ---
 
+### 🤝 Selected Upstream Contributions
+
+<!-- UPSTREAM-CONTRIBUTIONS:START -->
+* **[`CachyOS/CachyOS-PKGBUILDS#2322`](https://github.com/CachyOS/CachyOS-PKGBUILDS/pull/2322)** — fix: correct pkgdesc in cachyos-samba-settings to reflect CachyOS ins…
+* **[`caelestia-dots/shell#1593`](https://github.com/caelestia-dots/shell/pull/1593)** — fix\(services\): localize geocoding APIs and format global city names
+* **[`winboat-org/winboat#783`](https://github.com/winboat-org/winboat/pull/783)** — fix: resolve Vue Ref unwrapping bugs for Guest Server online status
+* **[`Matoking/protontricks#483`](https://github.com/Matoking/protontricks/pull/483)** — tests: Clear XDG environment variables in tests
+* **[`Henriklmao/headset-tui#1`](https://github.com/Henriklmao/headset-tui/pull/1)** — fix: update command usage instruction in install script to match bina…
+<!-- UPSTREAM-CONTRIBUTIONS:END -->
+
+---
+
 ### 💖 Sponsor & Support
 
 <div align="center">
